@@ -1,0 +1,14 @@
+# Node
+node_modules/
+# Env
+.env
+# Databases
+*.db
+# Builds
+dist/
+build/
+# VS Code
+.vscode/
+# Python
+__pycache__/
+*.pyc
